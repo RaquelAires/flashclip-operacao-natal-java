@@ -2,7 +2,7 @@
 
 Apresentação do minicurso FlashClip 2026.2, em HTML. A turma vira uma equipe de agentes secretos que ajuda o Papai Noel a organizar a entrega dos presentes, com o Duke, o mascote do Java. O visual mistura desenho animado de Natal com filme de espião: cada slide é uma página de livro de história guardada na pasta do agente, na frente de uma vila de Natal à noite, com um pisca-pisca de verdade no alto da tela.
 
-Versão do Flashclip com 79 slides. Projeto de origem: https://github.com/andreybueno-git/operacao-natal-java
+Projeto de origem: https://github.com/andreybueno-git/operacao-natal-java
 
 GitHub Pages deste repositório: https://raquelaires.github.io/flashclip-operacao-natal-java/
 
