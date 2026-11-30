@@ -1,0 +1,117 @@
+/* O tamanho da letra dos textos que não são título (pedido de 29/11): --lt para os textos e --lr para
+   os rótulos miúdos. Título, código e console ficam como estão. Cada slide leva o maior fator em que
+   nada corta nem encavala, medido etapa por etapa no Chromium e no WebKit. O padrão é o mais comum. */
+[data-id] { --lt: 1.38; --lr: 1.61; }
+[data-id="classe"], [data-id="inventario"], [data-id="scanner-muda"] { --lt: 1.38; --lr: 1.49; }
+[data-id="if"], [data-id="loop-infinito"] { --lt: 1.38; --lr: 1.36; }
+[data-id="variavel"], [data-id="for"], [data-id="while"] { --lt: 1.38; --lr: 1.30; }
+[data-id="at1"], [data-id="duas-condicoes"] { --lt: 1.31; --lr: 1.36; }
+[data-id="editor"] { --lt: 1.29; --lr: 1.49; }
+[data-id="capa"], [data-id="prazer-java"], [data-id="c5"], [data-id="concluida"], [data-id="plano-b"] { --lt: 1.27; --lr: 1.61; }
+[data-id="at2"] { --lt: 1.27; --lr: 1.36; }
+[data-id="at7"] { --lt: 1.27; --lr: 1.30; }
+[data-id="historia"] { --lt: 1.27; --lr: 1.24; }
+[data-id="instrucoes"] { --lt: 1.24; --lr: 1.24; }
+[data-id="at5"] { --lt: 1.22; --lr: 1.36; }
+[data-id="historia-java"] { --lt: 1.20; --lr: 1.36; }
+[data-id="m4"], [data-id="final"] { --lt: 1.20; --lr: 1.30; }
+[data-id="maldicao"] { --lt: 1.19; --lr: 1.61; }
+[data-id="m1"], [data-id="m2"], [data-id="m3"] { --lt: 1.13; --lr: 1.24; }
+/* folga para a letra maior: menos vão entre as peças nos slides mais cheios */
+[data-id="at1"] .q__corpo, [data-id="at2"] .q__corpo { gap: 13px; }
+[data-id="at5"] .q__corpo { gap: 9px; }
+[data-id="at1"] .q__cab, [data-id="at2"] .q__cab, [data-id="at5"] .q__cab { margin-bottom: 16px; }
+[data-id="at5"] .dica, [data-id="at1"] .dica { padding-top: 10px; padding-bottom: 8px; }
+[data-id="maldicao"] .q__corpo { gap: 16px; padding-top: 34px; }
+[data-id="else"] .bifurca { --lt: 1.13; }
+[data-id="historia"] .q__corpo > .col:last-child { padding-left: 34px; }
+[data-id="instrucoes"] .q__corpo { gap: 16px; } [data-id="instrucoes"] .pil { --lt: 1.13; padding-top: 7px; padding-bottom: 7px; }
+
+/* Projeção em sala: aproveitar a folha e reservar mais espaço para a leitura. */
+.slide .q { padding: 36px 76px 30px; }
+.q__cab { margin-bottom: 20px; }
+.q__corpo, .col { gap: 18px; }
+.q__corpo.lado { gap: 30px; }
+.q .kicker { font-size: 29px; }
+.q .titulo { font-size: 104px; }
+
+.cod pre, .con pre { font-size: 40px; line-height: 1.31; }
+.cod--pp pre, .con--pp pre { font-size: 35px; }
+.cod--p pre, .con--p pre { font-size: 38px; }
+.cod--g pre, .con--g pre { font-size: 49px; }
+.cod--gg pre { font-size: 69px; }
+.cod pre { padding-block: 14px; }
+.cod:not(.cod--sem-n):not(.cod--g):not(.cod--gg) .ln { padding-left: 2em; }
+.cod:not(.cod--g):not(.cod--gg) .ln__n { width: 1.55em; }
+.cod .ln__n { color: #bdc5db; }
+.cod .j-c { color: #bfd1bb; }
+.cod--focando .ln:not(.ln--foco) { opacity: .62; }
+.con { padding-inline: 40px; }
+
+/* Linhas compridas continuam no mesmo número, com a indentação original. */
+.cod .ln__c { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; }
+.cod .ln__t { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; vertical-align: top; }
+.con .cl { white-space: pre-wrap; overflow-wrap: anywhere; }
+.q--c2 .q__corpo > .col:first-child { flex: 1.65 !important; margin: 0 !important; }
+.q--c2 .q__corpo > .col:last-child { flex: 1; margin: 0 !important; }
+.q--campo .q__corpo { gap: 10px; }
+.q--campo .tx__fala { padding-block: 12px; }
+.q--campo .lst li { padding-block: 5px; }
+.q--campo .dica { min-height: 105px; }
+[data-id="for-mesa"] .tab td, [data-id="while-mesa"] .tab td { padding: 5px 10px; line-height: 1.12; }
+[data-id="for-mesa"] .tab th, [data-id="while-mesa"] .tab th { padding: 8px 10px; letter-spacing: .05em; }
+
+/* Nos desafios, deixar as dicas e o cronômetro visíveis ao mesmo tempo. */
+.q--campo .q__cab { padding-right: 490px; }
+.q--campo .titulo { font-size: 95px; }
+[data-id="at1"] .tx__txt, [data-id="at2"] .tx__txt { line-height: 1.15; }
+[data-id="at1"] .dica p, [data-id="at2"] .dica p { line-height: 1.15; }
+[data-id="at1"] .con pre, [data-id="at2"] .con pre { line-height: 1.19; }
+[data-id="at2"] .q__corpo > .tx .tx__fala { padding-top: 7px; padding-bottom: 7px; }
+[data-id="at7"] .q__cab, [data-id="at2"] .q__cab { margin-bottom: 6px; }
+
+[data-id="duas-condicoes"] .titulo { font-size: 94px; }
+[data-id="duas-condicoes"] .lado > .col:first-child { flex: 7; }
+[data-id="c5"] .lado > .col:first-child, [data-id="c8"] .lado > .col:first-child { flex: 10; }
+[data-id="c5"] .cod pre, [data-id="c8"] .cod pre { font-size: 33px; line-height: 1.2; }
+[data-id="c5"] .cod .ln__t, [data-id="c8"] .cod .ln__t { display: inline; }
+
+/* Correção do depósito vazio: separar o cabeçalho do terminal. */
+[data-id="c4"] .q__cab { margin-bottom: 48px; }
+[data-id="c4"] .q__corpo { align-items: flex-start; }
+[data-id="c4"] .lado > .col:first-child { flex: 8; }
+[data-id="c4"] .cod .ln__t { display: inline; }
+[data-id="c4"] .cod pre { line-height: 1.22; }
+
+/* Etiqueta do carrinho: reservar altura para as onze linhas e o rodapé. */
+[data-id="c2"] .q__corpo > .col:first-child { flex: 1.85 !important; }
+[data-id="c2"] .cod pre { font-size: 33px; line-height: 1.16; padding-block: 10px; }
+[data-id="c2"] .cod .ln__t { display: inline; }
+
+/* Abrir espaço para a conclusão depois da última ficha da triagem. */
+[data-id="c5"] .lado > .col:first-child { flex: 7.5; }
+[data-id="c5"] .q__corpo > .col:last-child { gap: 11px; }
+[data-id="c5"] .fichas { gap: 10px; }
+[data-id="c5"] .fichas li { padding: 8px 12px; gap: 6px; }
+[data-id="c5"] .con pre { line-height: 1.19; }
+
+.q__corpo.projecao-ajustada {
+  flex: none;
+  width: var(--largura-projecao);
+  height: var(--altura-projecao);
+  transform: scale(var(--escala-projecao));
+  transform-origin: left top;
+}
+
+.slide .q__corpo { transition: none !important; }
+.slide .q { padding-bottom: 52px; }
+
+[data-id="at5"] .q__corpo, [data-id="triagem-testes"] .q__corpo { justify-content: center; gap: 30px; }
+[data-id="at5"] .dicas { margin-top: 0; }
+[data-id="at5"] .tx__fala::after, [data-id="triagem-testes"] .tx__fala::after { display: none; }
+[data-id="triagem-testes"] .tab th, [data-id="triagem-testes"] .tab td { text-align: center; }
+[data-id="triagem-respostas"] .tab td { padding: 20px; }
+
+/* A linha de import e a linha em branco precedem a classe nestes exemplos. */
+.q--classe .casa__parede, .q--classe .casa__leg { margin-top: 128px; }
+.q--main .porta__leg, .q--main .porta__aqui { margin-top: 105px; }
