@@ -4,6 +4,8 @@ Apresentação do minicurso FlashClip 2026.2, em HTML. A turma vira uma equipe d
 
 Versão do Flashclip com 79 slides. Projeto de origem: https://github.com/andreybueno-git/operacao-natal-java
 
+GitHub Pages deste repositório: https://raquelaires.github.io/flashclip-operacao-natal-java/
+
 ## Para apresentar
 
 1. Abra o site publicado no GitHub Pages, ou dê dois cliques em **`index.html`** (abre no navegador, sem internet).
