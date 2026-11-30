@@ -229,6 +229,15 @@
       '<div class="pils" data-passo="2">' + pil('Aspas <b>" "</b>') + pil('Parênteses <b>( )</b>') + pil('<b>;</b> no fim') + pil('<b>S</b> de System maiúsculo') + '</div>'
   });
 
+  /* 17b --------------------------------------------------------------- Dica de digitação */
+  ficha(81, 'println-dica', {
+    m: 1, kicker: K + 'Dica de digitação', titulo: 'Achando o <em>println</em>',
+    classe: 'q--println-dica',
+    corpo:
+      '<p class="lead">No editor, digite <b>println</b> e escolha a sugestão (o quadradinho) que completa <b>System.out.println(...)</b>.</p>' +
+      '<div class="pils">' + pil('Digite <b>println</b>') + pil('Escolha o quadradinho') + pil('Preencha o texto entre aspas') + pil('<b>;</b> no fim') + '</div>'
+  });
+
   /* 18 --------------------------------------------------------------- Atividade 1 */
   campo(18, 'at1', {
     m: 1, at: 1, kicker: K + 'Desafio · 4 minutos', titulo: 'O cartão de Natal do <em>Duke</em>', min: 4,

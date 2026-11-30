@@ -81,16 +81,16 @@
       '<div class="c7">' + lista([
         'Quantidade negativa → “Quantidade inválida!”',
         'Quantidade 0 → “Nenhum presente para preparar!”',
-        'Senão: classifique o estoque (baixo ou suficiente) e prepare os presentes com o for',
+        'Senão: classifique o estoque (baixo se < 5, suficiente se >= 5) e, depois, prepare os presentes com o for',
         'No fim, sempre: “Feliz Natal!”'
       ], { classe: 'lst--p lst--pp' }) + '</div>' +
       '<div class="col c4 meio">' +
       perg('Antes de rodar: o que sai com quantidade <b>3</b>, <b>0</b>, <b>5</b> e <b>-1</b>? Em quais o for não dá nenhuma volta?', '', 0, { rotulo: 'Pense antes de rodar' }) +
       '</div></div>',
     dicas: [
-      'Comece pelas duas variáveis da Etapa 1.',
+      'Comece pelas duas variáveis da Etapa 1: String nome e int quantidade.',
       'Uma cadeia: if (&lt; 0), else if (== 0), else if (&lt; 5), else.',
-      'O for e o “Feliz Natal!” vêm depois da cadeia de if.'
+      'O for e o “Feliz Natal!” ficam depois da cadeia de if, fora do else — não dentro do else.'
     ],
     notas: 'Com 0 e com -1 o for não roda: a primeira pergunta (1 <= quantidade) já dá false. O “Feliz Natal!” aparece nos quatro casos.'
   });

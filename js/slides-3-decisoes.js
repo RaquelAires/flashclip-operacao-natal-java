@@ -128,7 +128,7 @@
         'Crie a variável ' + jv('quantidade') + ' valendo 2.',
         'Use <b>if</b> para mostrar “Tem presentes!” quando a quantidade for maior que zero.',
         'Depois do bloco, <b>fora das chaves</b>, mostre “Conferência encerrada.”',
-        'Agora troque para 0. Antes de rodar, preveja: quais linhas aparecem?'
+        'Agora troque a variável quantidade para 0. Antes de rodar, preveja: quais linhas aparecem?'
       ], { classe: 'lst--p' }),
     dicas: [
       'Copie a estrutura do slide anterior e mude só o necessário.',
@@ -238,6 +238,7 @@
         ['2', esc('quantidade < 5'), esc('3 < 5'), vf('true'), 'Mostra “' + esc(saida('elseif')) + '” e <b>PARA</b>'],
         ['3', 'else', '—', '—', 'Nem é olhado']
       ], { passo: 1, mono: [1, 2], tons: { 2: 'apagada' }, classe: 'tab--p tab--ordem' }) +
+      pil('Se a condição for true, a execução para ali — as verificações seguintes não são avaliadas.', 'calma') +
       perg('E se o teste ' + jv('quantidade < 5') + ' viesse primeiro, com quantidade 0?', 'Diria “' + esc(saida('ordem-trocada')) + '” para um depósito vazio!', 4, { tom: 'alerta' })
   });
 
@@ -258,11 +259,16 @@
         ['<code class="op">||</code>', '<b>OU</b>: pelo menos uma é true', esc('urgente || prioridade')],
         ['<code class="op">!</code>', '<b>NÃO</b>: inverte true e false', esc('!embrulhado')]
       ], { mono: [2], classe: 'tab--logicos tab--entra' }) +
+      '<p class="lead lead--p">E (&&): só é true se as duas forem true. OU (||): é true se pelo menos uma for true.</p>' +
       '<div class="circuitos" aria-label="Exemplos conferidos no Java">' +
       circuito(1, ['true', '&&', 'false'], LG[1] || '') +
       circuito(2, ['false', '||', 'true'], LG[2] || '') +
       circuito(3, ['!', 'true'], LG[4] || '') +
+      circuito(4, ['true', '&&', 'true'], LG[0] || '') +
+      circuito(5, ['false', '||', 'false'], LG[3] || '') +
+      circuito(6, ['!', 'false'], LG[5] || '') +
       '</div>' +
+      pil('Na prática: entra no trenó se temEstoque && pago; avisa se urgente || prioridade.', 'calma') +
       pil(jv('!embrulhado') + ' se lê “não está embrulhado”', 'calma')
   });
 
@@ -307,6 +313,7 @@
     m: 3, at: 5, kicker: K + 'Desafio · 7 minutos', titulo: 'A triagem do <em>trenó</em>', min: 7,
     pedido: '“Antes de subir no trenó, cada presente passa pela triagem. Escreva o programa que decide!”',
     corpo:
+      '<p class="lead lead--p">Objetivo: implementar as 4 regras da triagem com if, else if e else (e o !), para decidir se o presente pode ir para o trenó.</p>' +
       '<div class="fila" style="align-items:center">' +
       '<div class="c4">' + cod('a5', { classe: 'cod--pp cod--sem-n', linhas: [1, 3], rotulo: 'Comece com' }) + '</div>' +
       '<div class="c7">' + lista([

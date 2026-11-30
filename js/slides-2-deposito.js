@@ -201,25 +201,40 @@
       '<div class="col c4">' +
       con({ id: 'inventario' }, { classe: 'con--p', passos: [1, 2, 3, 4] }) +
       '<p class="lead lead--p" data-passo="2">Repare: o Java mostra <b>29.9</b>, sem o zero do final.</p>' +
+      pil('Boa prática: declare todas as variáveis no topo do código, antes dos println.', 'calma') +
       '</div>'
   });
 
   /* 31 --------------------------------------------------------------- Atividade 2 */
   campo(31, 'at2', {
     m: 2, at: 2, kicker: K + 'Desafio · 6 minutos', titulo: 'A etiqueta do <em>presente</em>', min: 6,
-    pedido: '“Chegaram 4 carrinhos de R$ 12,50, no setor B, ainda sem embrulho. Cadastre no NatalTech e imprima a etiqueta com o total! Vêm mais 2 de reserva: mostre também quantos serão.”',
+    pedido: '“Chegaram 4 carrinhos a R$ 12,50, setor B, sem embrulho. Cadastre no NatalTech e imprima a etiqueta com o total. Vêm 2 de reserva: mostre também quantos serão.”',
     corpo:
       '<div class="fila">' +
       con({ id: 'a2' }, { rotulo: 'O console tem que mostrar', classe: 'c6 con--p', imprime: false }) +
       '<div class="col c4 meio">' +
       perg('Se você esquecer os parênteses na linha da reserva, o console mostra <b>6</b> ou <b>42</b>?', '', 0, { rotulo: 'Pense antes de rodar' }) +
+      pil('int guarda número inteiro; double guarda decimal. Valor em reais é double: <b>12.50</b>.', 'calma') +
       '</div></div>',
     dicas: [
-      'Crie as 5 caixas primeiro, cada uma com seu tipo.',
-      'Junte com <b>+</b>. Cuidado com os espaços dentro das aspas.',
-      'Total = quantidade * valor. Reserva = quantidade + 2. Cada conta entre parênteses.'
+      'Crie 5 caixas: String, int, double, char, boolean.',
+      'Imprima 5 linhas: presente, qtd, total, reserva, embrulhado.',
+      'Contas no println: (qtd * valor) e (qtd + 2).'
     ],
     notas: 'São 5 variáveis e 5 println. A linha nova é a da reserva: sem parênteses, o + junta e sai 42 em vez de 6.'
+  });
+
+  /* 31b --------------------------------------------------------------- Dicas extras */
+  ficha(84, 'at2-dicas', {
+    m: 2, kicker: K + 'Dicas extras', titulo: 'Mais dicas da <em>etiqueta</em>',
+    classe: 'q--at2-dicas',
+    corpo:
+      '<div style="display:flex;justify-content:center;align-items:center;height:100%;width:100%">' +
+      '<div style="display:flex;justify-content:center;gap:26px;flex-wrap:wrap;max-width:1100px">' +
+      '<div class="dica" data-passo="1" style="flex:0 1 320px"><p class="dica__rot">Dica 1</p><p>Valor em reais: double (12.50), não int.</p></div>' +
+      '<div class="dica" data-passo="2" style="flex:0 1 320px"><p class="dica__rot">Dica 2</p><p>int é inteiro; double é decimal.</p></div>' +
+      '<div class="dica" data-passo="3" style="flex:0 1 320px"><p class="dica__rot">Dica 3</p><p>Cuidado com espaços dentro das aspas.</p></div>' +
+      '</div></div>' 
   });
 
   /* 32 --------------------------------------------------------------- */
