@@ -14,7 +14,8 @@
                 manda comandos: não ponha nas notas nada que não possa ser público. */
 window.OPNATAL_CONFIG = {
   urlPublica: '',
-  urlFeedback: '',
+  urlFeedback: 'https://docs.google.com/forms/d/e/1FAIpQLSeFxoejzDTrEe3k31-K5hqDsC25UYP1vVp1lvL6kVZhO3q77Q/viewform',
+  imagemFeedback: 'img/qr-feedback.png',
   corretores: [
     'wss://broker.emqx.io:8084/mqtt',
     'wss://broker.hivemq.com:8884/mqtt',

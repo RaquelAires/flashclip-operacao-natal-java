@@ -28,7 +28,15 @@
     $$('.feedback').forEach(function (f) {
       var q = f.querySelector('.feedback__qr');
       f.classList.toggle('feedback--pronto', !!url);
-      if (q) q.innerHTML = url ? window.DECK.qr(url, 8) : '<span>[QR Code do feedback]</span>';
+      if (!q) return;
+      if (url && window.OPNATAL_CONFIG && url === window.OPNATAL_CONFIG.urlFeedback && window.OPNATAL_CONFIG.imagemFeedback) {
+        var imagem = document.createElement('img');
+        imagem.src = window.OPNATAL_CONFIG.imagemFeedback;
+        imagem.alt = 'QR Code para responder ao formulário do Flashclip';
+        q.replaceChildren(imagem);
+        return;
+      }
+      q.innerHTML = url ? window.DECK.qr(url, 8) : '<span>[QR Code do feedback]</span>';
     });
   }
   window.OPNATAL_FEEDBACK = {

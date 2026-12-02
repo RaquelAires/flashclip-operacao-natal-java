@@ -367,3 +367,8 @@
 /* o Run do site (stdin) só aperta quando acende, na etapa 4: a regra do Run da missão 1
    (.slide.e1 .run, css/missoes.css) ligava o aperto já na etapa 1, com o botão ainda apagado */
 .slide.e1:not(.e4) .run--p { animation: none; }
+
+.cartela--fim .cartela__texto { top: 96px; }
+.cartela--fim .feedback__qr { width: 360px; height: 360px; padding: 0; }
+.cartela--fim .feedback__qr::before { display: none; }
+.cartela--fim .feedback__qr img { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
