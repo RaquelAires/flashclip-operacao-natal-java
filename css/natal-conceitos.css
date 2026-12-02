@@ -372,3 +372,7 @@
 .cartela--fim .feedback__qr { width: 360px; height: 360px; padding: 0; }
 .cartela--fim .feedback__qr::before { display: none; }
 .cartela--fim .feedback__qr img { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+.cartela--fim .titulo--cartela { font-size: 110px; }
+.cartela--fim .procurado { position: relative; left: auto; top: auto; --w: 205px; margin: 22px 0 0 34px; }
+.cartela--fim .feedback { position: absolute; left: 970px; top: 162px; width: 390px; flex-direction: column; gap: 20px; margin: 0; text-align: center; }
+.cartela--fim .feedback p { max-width: 390px; font-size: 38px; text-shadow: 0 2px 5px #0e0c2e; }
