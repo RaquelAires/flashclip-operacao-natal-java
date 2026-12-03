@@ -85,6 +85,19 @@
       '</div>'
   });
 
+  ficha(85, 'quiz-nome-java', {
+    m: 1, kicker: K + 'Quiz do Duke', titulo: 'Qual foi o <em>primeiro nome</em> da linguagem Java?',
+    corpo:
+      '<div class="g2">' +
+      card('A · Maple', '') +
+      card('B · Oak', '') +
+      card('C · Cedar', '') +
+      card('D · Pine', '') +
+      '</div>' +
+      pil('Resposta: B · Oak. Em inglês, oak significa “carvalho”.', 'ok', 1),
+    notas: 'Peça à turma que vote em A, B, C ou D. Depois, avance uma vez para revelar a resposta.'
+  });
+
   /* 10 --------------------------------------------------------------- */
   ficha(10, 'historia-java', {
     m: 1, kicker: K + 'Conhecendo o Java', titulo: 'A história do Java: de <em>Oak</em> a Java!',
