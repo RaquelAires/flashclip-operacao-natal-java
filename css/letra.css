@@ -115,3 +115,22 @@
 /* A linha de import e a linha em branco precedem a classe nestes exemplos. */
 .q--classe .casa__parede, .q--classe .casa__leg { margin-top: 128px; }
 .q--main .porta__leg, .q--main .porta__aqui { margin-top: 105px; }
+
+/* Quiz do Duke: a grade e o gabarito compartilham o centro do quadro. */
+[data-id="quiz-nome-java"] .q__corpo {
+  justify-content: center;
+  align-items: center;
+  gap: 52px;
+}
+[data-id="quiz-nome-java"] .quiz-opcoes {
+  width: 88%;
+  gap: 38px 52px;
+}
+[data-id="quiz-nome-java"] .quiz-opcao {
+  min-height: 132px;
+  justify-content: center;
+}
+[data-id="quiz-nome-java"] .pil {
+  align-self: center;
+  text-align: center;
+}
