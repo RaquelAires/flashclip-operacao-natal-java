@@ -85,17 +85,17 @@
       '</div>'
   });
 
-  ficha(85, 'quiz-nome-java', {
-    m: 1, kicker: K + 'Quiz do Duke', titulo: 'Qual foi o <em>primeiro nome</em> da linguagem Java?',
+  campo(85, 'quiz-nome-java', {
+    m: 1, min: 1, kicker: K + 'Quiz do Duke', titulo: 'Qual foi o <em>primeiro nome</em> da linguagem Java?',
     corpo:
-      '<div class="g2">' +
-      card('A · Maple', '') +
-      card('B · Oak', '') +
-      card('C · Cedar', '') +
-      card('D · Pine', '') +
+      '<div class="g2 quiz-opcoes" role="radiogroup" aria-label="Escolha uma alternativa">' +
+      ['A · Maple', 'B · Oak', 'C · Cedar', 'D · Pine'].map(function (opcao) {
+        var correta = opcao === 'B · Oak' ? ' quiz-correta' : '';
+        return '<label class="card quiz-opcao' + correta + '"><input type="radio" name="quiz-nome-java">' + opcao + '</label>';
+      }).join('') +
       '</div>' +
       pil('Resposta: B · Oak. Em inglês, oak significa “carvalho”.', 'ok', 1),
-    notas: 'Peça à turma que vote em A, B, C ou D. Depois, avance uma vez para revelar a resposta.'
+    notas: 'Inicie o cronômetro, peça os votos e marque a escolha da turma. Avance uma vez para revelar a resposta.'
   });
 
   /* 10 --------------------------------------------------------------- */
