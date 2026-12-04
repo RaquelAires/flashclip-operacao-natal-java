@@ -137,4 +137,4 @@
 
 [data-id="ordem"]:not(.e4) .ordem-invertida,
 [data-id="ordem"].e4 .q__corpo > :not(.ordem-invertida) { display: none; }
-[data-id="ordem"] .ordem-invertida { align-items: center; }
+[data-id="ordem"] .ordem-invertida { display: contents; }

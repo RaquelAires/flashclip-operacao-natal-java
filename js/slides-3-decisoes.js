@@ -239,13 +239,16 @@
         ['3', 'else', '—', '—', 'Nem é olhado']
       ], { passo: 1, mono: [1, 2], tons: { 2: 'apagada' }, classe: 'tab--p tab--ordem' }) +
       pil('Depois do primeiro teste verdadeiro, o Java segue para o fim desta cadeia de decisões.', 'calma') +
-      '<div class="ordem-invertida lado">' +
-      '<div class="col c7">' + cod({ txt: "int quantidade = 0;\nif (quantidade < 5) {\n    System.out.println(\"Estoque baixo!\");\n} else if (quantidade == 0) {\n    System.out.println(\"Sem presentes!\");\n} else {\n    System.out.println(\"Estoque suficiente!\");\n}" }, { classe: 'cod--p', rotulo: 'Ordem invertida · quantidade = 0', foco: { 5: [2, 3] } }) + '</div>' +
-      '<div class="col c5">' +
-      perg('Com zero presentes, qual mensagem aparece agora?', 'Estoque baixo!', 5, { tom: 'alerta' }) +
-      '<div data-passo="5">' + card('Primeiro teste', jv('0 < 5') + ' é verdadeiro. O Java imprime a mensagem desse bloco.') + '</div>' +
-      '<div data-passo="6">' + card('E o teste de zero?', 'O Java pula o ' + jv('else if') + '. Para exibir “Sem presentes!”, teste ' + jv('quantidade == 0') + ' primeiro.') + '</div></div></div>',
-    notas: 'Após a tabela com 3, avance para a ordem invertida com 0. Peça uma previsão antes de revelar a saída. No último avanço, compare com o teste de zero em primeiro lugar.'
+      '<div class="ordem-invertida">' +
+      '<p class="lead lead--p">Com <b>0 presentes</b>, qual mensagem sai se testarmos ' + jv('quantidade < 5') + ' primeiro?</p>' +
+      tab(['Passo', 'Pergunta', 'Com 0', 'Resposta', 'O que acontece'], [
+        ['1', esc('quantidade < 5'), esc('0 < 5'), vf('true'), 'Mostra “' + esc(saida('ordem-trocada')) + '”'],
+        ['2', esc('quantidade == 0'), '—', '—', 'Teste pulado: o primeiro já foi verdadeiro'],
+        ['3', 'else', '—', '—', 'Também é pulado']
+      ], { passo: 5, mono: [1, 2], tons: { 1: 'apagada', 2: 'apagada' }, classe: 'tab--p tab--ordem' }) +
+      pil('Para mostrar “Sem presentes!” quando o estoque está vazio, teste ' + jv('quantidade == 0') + ' primeiro.', 'calma', 7) +
+      '</div>',
+    notas: 'Após a tabela com 3, apresente a pergunta com 0 presentes. Peça à turma que preveja a saída. Revele uma linha por vez e observe que o teste de zero nem chega a ser avaliado.'
   });
 
   /* 48 --------------------------------------------------------------- */
