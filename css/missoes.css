@@ -59,9 +59,9 @@
 .planta__rota { fill: none; stroke: var(--tinta); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 780; stroke-dashoffset: 780; transition: stroke-dashoffset .8s var(--troca), opacity .4s; }
 .slide.e1 .planta__rota { stroke-dashoffset: 670; } .slide.e2 .planta__rota { stroke-dashoffset: 490; }
 .slide.e3 .planta__rota { stroke-dashoffset: 310; } .slide.e4 .planta__rota { stroke-dashoffset: 0; }
-.slide.e5 .planta__rota { opacity: .18; }
+.slide.e6 .planta__rota { opacity: .18; }
 .planta__atalho { fill: none; stroke: var(--vermelho-2); stroke-width: 7; stroke-dasharray: 18 14; stroke-linecap: round; opacity: 0; transition: opacity .4s; }
-.slide.e5 .planta__atalho { opacity: 1; }
+.slide.e6 .planta__atalho { opacity: 1; }
 .planta__no circle { fill: #fffdf4; stroke: var(--tinta); stroke-width: 5; transition: fill .3s; }
 .planta__no text { fill: var(--tinta); font: 800 32px/1 var(--f-titulo-u); text-anchor: middle; transition: fill .3s; }
 .slide.e1 .planta__no--1 circle, .slide.e2 .planta__no--2 circle, .slide.e3 .planta__no--3 circle, .slide.e4 .planta__no--4 circle { fill: var(--vermelho-2); }
@@ -74,10 +74,10 @@
 .slide.e1 .planta { --ax: 80; --ay: 390; } .slide.e2 .planta { --ax: 260; --ay: 390; }
 .slide.e3 .planta { --ax: 260; --ay: 210; } .slide.e4 .planta { --ax: 440; --ay: 80; }
 .planta__agente { position: absolute; left: 22px; top: 49px; width: 58px; height: auto; transform: translate(calc(var(--ax) * 1px - 29px), calc(var(--ay) * 1px - 96px)); transition: transform .8s var(--troca); filter: drop-shadow(5px 6px 0 rgba(11, 11, 13, .3)); }
-.slide.e5 .planta__agente { animation: atalho 1.2s var(--troca) .35s backwards; }
+.slide.e6 .planta__agente { animation: atalho 1.2s var(--troca) .35s backwards; }
 @keyframes atalho { from { transform: translate(51px, 404px); } }
 .planta__erro { position: absolute; left: 22px; right: 22px; bottom: 96px; margin: 0; padding: 10px 14px; background: var(--vermelho); color: #fff7e6; border: 4px solid var(--tinta); font: 800 24px/1.2 var(--f-texto-u); text-align: center; opacity: 0; transform: rotate(-2deg) scale(1.3); transition: opacity .2s steps(2) 1.3s, transform .3s var(--sai) 1.3s; }
-.slide.e5 .planta__erro { opacity: 1; transform: rotate(-2deg); }
+.slide.e6 .planta__erro { opacity: 1; transform: rotate(-2deg); }
 
 /* 6: a ponte entre a ideia e o computador */
 .ponte { position: relative; display: grid; grid-template-columns: 1fr 120px 1fr 120px 1fr; align-items: center; margin-top: 14px; }

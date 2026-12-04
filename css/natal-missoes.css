@@ -72,7 +72,7 @@
    Ela caía em cima da legenda "entrada"; desce 70 px, para a sobra de papel ao pé da planta
    (os dois estados da peça, guardada e à mostra, repetem o giro e a escala de css/missoes.css). */
 .planta__erro { transform: translateY(70px) rotate(-2deg) scale(1.3); }
-.slide.e5 .planta__erro { transform: translateY(70px) rotate(-2deg); }
+.slide.e6 .planta__erro { transform: translateY(70px) rotate(-2deg); }
 .planta__erro { color: #fff; border-color: var(--tinta); border-radius: 12px 20px 14px 22px / 20px 12px 22px 14px; box-shadow: 6px 8px 0 rgba(42, 27, 61, .2); }
 .planta__erro::before { content: "!"; position: absolute; left: -18px; top: -20px; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: #fff; color: var(--vermelho); box-shadow: 0 0 0 3px var(--tinta); font: 800 26px/1 var(--f-texto-u); }
 

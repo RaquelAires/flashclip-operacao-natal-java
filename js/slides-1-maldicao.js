@@ -23,7 +23,7 @@
         'Confira a etiqueta: é mesmo da Ana?',
         'Leve o presente até a bancada.'
       ], { passo: 1, classe: 'ordem' }) +
-      pil('E se o passo 4 viesse antes do 1?', '', 5) +
+      pil('O que aconteceria se o Duke começasse pelo passo 4?', '', 5) +
       '</div>' +
       '<div class="planta" aria-hidden="true">' +
       '<p class="planta__rot">Depósito · percurso</p>' +
@@ -41,7 +41,7 @@
       '<text class="planta__leg" x="150" y="530">entrada</text>' +
       '</svg>' +
       '<img class="planta__agente" src="img/duke.webp" width="420" height="548" alt="">' +
-      '<p class="planta__erro">Chegou à bancada de mãos vazias.</p>' +
+      '<p class="planta__erro" data-passo="6">Chegou à bancada de mãos vazias.</p>' +
       '</div>',
     notas: 'Os quatro lugares começam em branco: antes de cada etapa, peça para a turma ditar o próximo passo. Depois mostre a ordem certa.'
   });
