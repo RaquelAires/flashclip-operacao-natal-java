@@ -208,12 +208,12 @@
   });
 
   /* 45 --------------------------------------------------------------- */
-  function regua() {
-    return '<div class="regua" role="img" aria-label="0: vazio. 1 a 4: baixo. 5 ou mais: suficiente. Testando com quantidade igual a 3.">' +
+  function regua(quantidade) {
+    return '<div class="regua" role="img" aria-label="0: vazio. 1 a 4: baixo. 5 ou mais: suficiente. Testando com quantidade igual a ' + quantidade + '.">' +
       '<span class="regua__z regua__z--0"><b>0</b><small>vazio</small></span>' +
       '<span class="regua__z regua__z--1"><b>1 a 4</b><small>baixo</small></span>' +
       '<span class="regua__z regua__z--2"><b>5 ou mais</b><small>suficiente</small></span>' +
-      '<span class="regua__m">Testando com quantidade = 3</span></div>';
+      '<span class="regua__m">Testando com quantidade = ' + quantidade + '</span></div>';
   }
   ficha(45, 'else-if', {
     m: 3, kicker: K + 'Decisões', titulo: 'else if: mais de <em>dois caminhos</em>',
@@ -232,7 +232,7 @@
     m: 3, kicker: K + 'Passo a passo', titulo: 'A ordem das verificações <em>importa</em>',
     classe: 'q--ordem',
     corpo:
-      regua() +
+      regua(3) +
       tab(['Passo', 'Pergunta', 'Com 3', 'Resposta', 'O que acontece'], [
         ['1', esc('quantidade == 0'), esc('3 == 0'), vf('false'), 'Pula para o próximo teste'],
         ['2', esc('quantidade < 5'), esc('3 < 5'), vf('true'), 'Mostra “' + esc(saida('elseif')) + '” e <b>PARA</b>'],
@@ -240,9 +240,9 @@
       ], { passo: 1, mono: [1, 2], tons: { 2: 'apagada' }, classe: 'tab--p tab--ordem' }) +
       pil('Depois do primeiro teste verdadeiro, o Java segue para o fim desta cadeia de decisões.', 'calma') +
       '<div class="ordem-invertida">' +
-      '<p class="lead lead--p">Com <b>0 presentes</b>, qual mensagem sai se testarmos ' + jv('quantidade < 5') + ' primeiro?</p>' +
+      regua(0) +
       tab(['Passo', 'Pergunta', 'Com 0', 'Resposta', 'O que acontece'], [
-        ['1', esc('quantidade < 5'), esc('0 < 5'), vf('true'), 'Mostra “' + esc(saida('ordem-trocada')) + '”'],
+        ['1', esc('quantidade < 5'), esc('0 < 5'), vf('true'), 'Mostra “' + esc(saida('ordem-trocada')) + '” e <b>PARA</b>'],
         ['2', esc('quantidade == 0'), '—', '—', 'Teste pulado: o primeiro já foi verdadeiro'],
         ['3', 'else', '—', '—', 'Também é pulado']
       ], { passo: 5, mono: [1, 2], tons: { 1: 'apagada', 2: 'apagada' }, classe: 'tab--p tab--ordem' }) +

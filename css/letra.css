@@ -138,3 +138,6 @@
 [data-id="ordem"]:not(.e4) .ordem-invertida,
 [data-id="ordem"].e4 .q__corpo > :not(.ordem-invertida) { display: none; }
 [data-id="ordem"] .ordem-invertida { display: contents; }
+
+[data-id="ordem"] .ordem-invertida .regua__m { left: 0; transform: none; animation: none; }
+[data-id="ordem"] .ordem-invertida .regua__m::after { left: 82px; }
