@@ -242,11 +242,19 @@
       '<div class="ordem-invertida">' +
       regua(0) +
       tab(['Passo', 'Pergunta', 'Com 0', 'Resposta', 'O que acontece'], [
-        ['1', esc('quantidade < 5'), esc('0 < 5'), vf('true'), 'Mostra “' + esc(saida('ordem-trocada')) + '” e <b>PARA</b>'],
+        ['1', esc('quantidade < 5'), esc('0 < 5'), vf('true'), 'Mostra “' + esc(saida('ordem-trocada')) + '” para um estoque vazio'],
         ['2', esc('quantidade == 0'), '—', '—', 'Teste pulado: o primeiro já foi verdadeiro'],
         ['3', 'else', '—', '—', 'Também é pulado']
       ], { passo: 5, mono: [1, 2], tons: { 1: 'apagada', 2: 'apagada' }, classe: 'tab--p tab--ordem' }) +
-      pil('Para mostrar “Sem presentes!” quando o estoque está vazio, teste ' + jv('quantidade == 0') + ' primeiro.', 'calma', 7) +
+      pil('Zero também é menor que 5. Se esse teste vem primeiro, o Java pula a verificação de estoque vazio.', 'alerta', 7) +
+      '<div class="ordem-corrigida" data-passo="8">' +
+      tab(['Passo', 'Pergunta', 'Com 0', 'Resposta', 'O que acontece'], [
+        ['1', esc('quantidade == 0'), '0 == 0', vf('true'), 'Mostra “Sem presentes!” — estoque vazio'],
+        ['2', esc('quantidade < 5'), '—', '—', 'Teste pulado'],
+        ['3', 'else', '—', '—', 'Também é pulado']
+      ], { mono: [1, 2], tons: { 1: 'apagada', 2: 'apagada' }, classe: 'tab--p tab--ordem' }) +
+      pil('Ordem correta: verifique o zero primeiro. Assim, apenas 1 a 4 presentes entram em “Estoque baixo!”.', 'ok') +
+      '</div>' +
       '</div>',
     notas: 'Após a tabela com 3, apresente a pergunta com 0 presentes. Peça à turma que preveja a saída. Revele uma linha por vez e observe que o teste de zero nem chega a ser avaliado.'
   });

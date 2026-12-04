@@ -141,3 +141,8 @@
 
 [data-id="ordem"] .ordem-invertida .regua__m { left: 0; transform: none; animation: none; }
 [data-id="ordem"] .ordem-invertida .regua__m::after { left: 82px; }
+
+[data-id="ordem"]:not(.e8) .ordem-corrigida,
+[data-id="ordem"].e8 .ordem-invertida > .tab,
+[data-id="ordem"].e8 .ordem-invertida > .pil { display: none; }
+[data-id="ordem"].e8 .ordem-corrigida { display: contents; }
