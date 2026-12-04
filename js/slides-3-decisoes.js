@@ -238,8 +238,14 @@
         ['2', esc('quantidade < 5'), esc('3 < 5'), vf('true'), 'Mostra “' + esc(saida('elseif')) + '” e <b>PARA</b>'],
         ['3', 'else', '—', '—', 'Nem é olhado']
       ], { passo: 1, mono: [1, 2], tons: { 2: 'apagada' }, classe: 'tab--p tab--ordem' }) +
-      pil('Se a condição for true, a execução para ali — as verificações seguintes não são avaliadas.', 'calma') +
-      perg('E se o teste ' + jv('quantidade < 5') + ' viesse primeiro, com quantidade 0?', 'Diria “' + esc(saida('ordem-trocada')) + '” para um depósito vazio!', 4, { tom: 'alerta' })
+      pil('Depois do primeiro teste verdadeiro, o Java segue para o fim desta cadeia de decisões.', 'calma') +
+      '<div class="ordem-invertida lado">' +
+      '<div class="col c7">' + cod({ txt: "int quantidade = 0;\nif (quantidade < 5) {\n    System.out.println(\"Estoque baixo!\");\n} else if (quantidade == 0) {\n    System.out.println(\"Sem presentes!\");\n} else {\n    System.out.println(\"Estoque suficiente!\");\n}" }, { classe: 'cod--p', rotulo: 'Ordem invertida · quantidade = 0', foco: { 5: [2, 3] } }) + '</div>' +
+      '<div class="col c5">' +
+      perg('Com zero presentes, qual mensagem aparece agora?', 'Estoque baixo!', 5, { tom: 'alerta' }) +
+      '<div data-passo="5">' + card('Primeiro teste', jv('0 < 5') + ' é verdadeiro. O Java imprime a mensagem desse bloco.') + '</div>' +
+      '<div data-passo="6">' + card('E o teste de zero?', 'O Java pula o ' + jv('else if') + '. Para exibir “Sem presentes!”, teste ' + jv('quantidade == 0') + ' primeiro.') + '</div></div></div>',
+    notas: 'Após a tabela com 3, avance para a ordem invertida com 0. Peça uma previsão antes de revelar a saída. No último avanço, compare com o teste de zero em primeiro lugar.'
   });
 
   /* 48 --------------------------------------------------------------- */
