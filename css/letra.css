@@ -146,3 +146,15 @@
 [data-id="ordem"].e8 .ordem-invertida > .tab,
 [data-id="ordem"].e8 .ordem-invertida > .pil { display: none; }
 [data-id="ordem"].e8 .ordem-corrigida { display: contents; }
+
+[data-id="patrocinadores"] .q__corpo { gap: 22px; justify-content: center; }
+.cota { display: flex; align-items: stretch; border: 3px solid var(--tinta); border-radius: 18px; overflow: hidden; background: #fff; box-shadow: 6px 6px 0 var(--tinta); }
+.cota h3 { display: grid; place-items: center; width: 170px; flex: none; margin: 0; font: 800 41px/1 var(--f-titulo-u); text-transform: uppercase; color: #211830; }
+.cota--ouro h3 { background: #ffd572; }
+.cota--prata h3 { background: #dbe0e8; }
+.cota--bronze h3 { background: #eab894; }
+.cota ul { flex: 1; display: flex; list-style: none; margin: 0; padding: 13px 14px; }
+.cota li { display: grid; place-items: center; flex: 1; min-width: 0; padding: 0 12px; }
+.cota li + li { border-left: 2px solid #eee9e0; }
+.cota img { display: block; width: 100%; height: 153px; object-fit: contain; }
+.cota--ouro img { height: 180px; }

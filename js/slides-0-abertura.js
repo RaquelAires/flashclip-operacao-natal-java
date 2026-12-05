@@ -25,6 +25,31 @@
     }).join('') + '</ul>'
   });
 
+  ficha(86, 'patrocinadores', {
+    m: 0, kicker: 'Flashclip 2026.2', titulo: 'Nossos <em>patrocinadores</em>',
+    corpo:
+      '<section class="cota cota--ouro"><h3>Ouro</h3><ul>' +
+      '<li><img src="img/patrocinadores/marcora.webp" alt="Marcora"></li>' +
+      '<li><img src="img/patrocinadores/gabi-salgados.webp" alt="Gabi Salgados"></li>' +
+      '<li><img src="img/patrocinadores/sublime.webp" alt="Sublime Sports"></li>' +
+      '</ul></section>' +
+      '<section class="cota cota--prata"><h3>Prata</h3><ul>' +
+      '<li><img src="img/patrocinadores/meu-economico-taquari.webp" alt="Meu Econômico Taquari"></li>' +
+      '<li><img src="img/patrocinadores/cantina-recanto-da-noca.webp" alt="Cantina Recanto da Noca"></li>' +
+      '<li><img src="img/patrocinadores/i3-sistemas.webp" alt="i3 Sistemas"></li>' +
+      '<li><img src="img/patrocinadores/clinica-cuidare.webp" alt="Clínica Cuidare"></li>' +
+      '<li><img src="img/patrocinadores/ordana-ia.webp" alt="Ordana IA"></li>' +
+      '</ul></section>' +
+      '<section class="cota cota--bronze"><h3>Bronze</h3><ul>' +
+      '<li><img src="img/patrocinadores/tia-renata-lanchonete.webp" alt="Tia Renata Lanchonete"></li>' +
+      '<li><img src="img/patrocinadores/cacau-gourmet.webp" alt="Cacau Gourmet"></li>' +
+      '<li><img src="img/patrocinadores/rubens-uchoa.webp" alt="Rubens Uchôa"></li>' +
+      '<li><img src="img/patrocinadores/araujos-cakes.webp" alt="Araújo’s Cakes"></li>' +
+      '<li><img src="img/patrocinadores/al-spider-club.webp" alt="Alspider Club"></li>' +
+      '<li><img src="img/patrocinadores/superpai-supermercado.webp" alt="Superpai Supermercado"></li>' +
+      '</ul></section>'
+  });
+
   ficha(3, 'historia', {
     m: 0, kicker: 'A história de hoje', titulo: 'Conheça o <em>Duke</em>, o mascote do Java',
     arranjo: 'lado', classe: 'q--historia',
